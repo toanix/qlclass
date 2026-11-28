@@ -1,9 +1,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "qlclass",
-  "main": "server/index.js",
+  "main": "worker.js",
   "compatibility_date": "2026-11-28",
   "compatibility_flags": [
     "nodejs_compat"
-  ]
+  ],
+  "alias": {
+    "iconv-lite": "./worker-shims/iconv-lite.js",
+    "@libsql/client": "./worker-shims/libsql-client.js"
+  },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
 }

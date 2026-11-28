@@ -6,6 +6,8 @@ Thumbs.db
 .env
 .env.local
 .vercel
+.wrangler/
+.wrangler-dry-run/
 data/
 public/uploads/
 *.tsbuildinfo
